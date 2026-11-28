@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Slot merging is a lightweight operation that combines overlapping slots to improve object-centric representations.">
+  <meta name="keywords" content="When Slots Compete: Slot Merging in Object-Centric Learning">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When Slots Compete: Slot Merging in Object-Centric Learning</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.ico" type="image/x-icon">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+    </div>
+
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">When Slots Compete: Slot Merging in Object-Centric Learning</h1>
+          <div class="is-size-5 publication-authors">
+            <!-- <h2 class="subtitle is-3">Add venue here</h2> -->
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=JF0t4D8AAAAJ">Christos Chatzisavvas</a><sup>1, 2, *</sup>,</span>
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=O1SF5EEAAAAJ">Panagiotis Rigas</a><sup>3, 4, *</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=N7lcbSUAAAAJ">Ioannis Chamodrakas</a><sup>3</sup>,
+            </span>
+            <br>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=-UG3WXoAAAAJ">Nikolaos Mitianoudis</a><sup>1, 2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=MCna7YcAAAAJ">Vassilis Katsouros</a><sup>2</sup>,
+            </span>
+            <span class="author-block">
+              and <a href="https://scholar.google.com/citations?user=C6D6LdoAAAAJ">George Ioannakis</a><sup>2</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors" style="margin-top: 15px;">
+            <span class="author-block"><sup>1</sup>Department of Electrical and Computer Engineering, Democritus University of Thrace, Greece</span><br>
+            <span class="author-block"><sup>2</sup>Institute for Language and Speech Processing, Athena Research Center, Greece</span><br>
+            <span class="author-block"><sup>3</sup>Department of Informatics & Telecommunications, National and Kapodistrian University of Athens, Greece</span><br>
+            <span class="author-block"><sup>4</sup>Archimedes, Athena Research Center, Greece</span><br>
+            <small>* Equal contribution</small>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <span class="link-block">
+                <a href="https://arxiv.org/pdf/2603.11246"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2603.11246"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/cchatzisa/WhenSlotsCompete"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+            </div>
+          </div>
+          <img src="./static/images/teaser.webp" alt="Examples of object-level segmentation with and without slot merging." style="width: 95%; max-width: 800px; margin-bottom: 20px;">
+          <p>
+            <strong>TL;DR</strong> Slot merging addresses slot competition by combining slots that attend to the same object, reducing fragmented object representations without discarding potentially useful information. The method integrates into existing object-centric architectures and improves object discovery across multiple benchmarks.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Abstract Section -->
+<section class="section has-background-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Slot-based object-centric learning represents an image as a set of latent slots with a decoder that combines them into an image or features. The decoder specifies how slots are combined into an output, but the structure of the slot set is typically fixed: the number of slots is chosen upfront and slots are only refined. This can lead to multiple slots competing for overlapping regions of the same entity rather than focusing on distinct regions. We introduce slot merging: a drop-in, lightweight operation on the slot set that merges overlapping slots during training. We quantify overlap with a Soft-IoU score between slot-attention maps and combine selected pairs via a barycentric update that preserves gradient flow. Merging follows a fixed policy, with the decision threshold inferred from overlap statistics, requiring no additional learnable modules. Integrating into DINOSAUR, SPOT, and SlotDiffusion, slot merging improves object discovery and segmentation, achieving competitive performance compared with adaptive methods with only minor computational overhead. Its benefits extend to object recognition, set prediction, compositional generation, and slot-level scene editing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Overview Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Overview of Slot Merging</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Slot Attention represents an image using a set of slots,
+            which compete to explain different regions of the scene.
+            When multiple slots attend to the same object, its representation
+            can become fragmented across several slots. Instead of discarding
+            these slots, <b>slot merging</b> is a lightweight,
+            plug-and-play operation that combines competing slots into a
+            single, more coherent representation.
+          </p>
+        </div>
+
+        <img src="./static/images/method.webp"
+             alt="Overview of slot merging, showing overlap estimation, iterative merging of competing slots, and decoding of the refined slot set."
+             style="width: 95%; max-width: 800px; margin-bottom: 20px;">
+
+        <div class="content has-text-justified">
+          <p>
+            Slot merging operates on the slots and attention maps produced
+            by Slot Attention and consists of three steps:
+          </p>
+
+          <ul>
+            <li>
+              <b>Measure slot overlap.</b>
+              Pairwise Soft-IoU scores are computed between slot-attention
+              maps to identify slots that attend to overlapping image regions.
+              Higher scores indicate stronger spatial overlap and potential
+              competition to represent the same object.
+            </li>
+
+            <li>
+              <b>Merge competing slots.</b>
+              The pair with the highest overlap is selected and merged
+              whenever its Soft-IoU score exceeds a data-driven threshold.
+              The slot vectors are combined according to their attention
+              mass, while their attention maps are summed, preserving the
+              total attention mass.
+            </li>
+
+            <li>
+              <b>Repeat and decode.</b>
+              After each merge, the overlap scores are recomputed and the
+              process is repeated until no pair exceeds the threshold.
+              Merged-away slots are masked out, and only active slots are
+              passed to the decoder. The differentiable merge operator
+              preserves gradient flow during training.
+            </li>
+          </ul>
+
+          <p>
+            The merging threshold is estimated from the distribution of
+            attention overlaps observed during training, without additional
+            learnable parameters. Slot merging can be integrated into
+            existing slot-based architectures, including DINOSAUR, SPOT,
+            and SlotDiffusion, without changing their core design.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Experimental Results Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Experimental Results</h2>
+
+        <div class="content has-text-justified">
+          <h3 class="title is-4">Object Discovery</h3>
+          <p>
+            We evaluate slot merging with DINOSAUR and SPOT on PASCAL VOC,
+            MS COCO, MOVi-C, and MOVi-E. Merging improves object discovery
+            across both architectures. With DINOSAUR, mBOc increases from
+            51.2 to 55.34 on VOC and from 38.8 to 42.78 on COCO, while
+            mBOi on MOVi-C increases from 42.4 to 48.35. With SPOT,
+            mBOc on VOC increases from 55.6 to 57.35 and mBOi on MOVi-C
+            from 47.3 to 49.50. Merging can also be applied at inference
+            without retraining.
+          </p>
+
+          <div class="columns is-centered is-multiline" style="margin-top: 20px;">
+            <div class="column is-full">
+              <figure class="image">
+                <img src="./static/images/vis_res.webp"
+                     alt="Qualitative object discovery results on COCO and PASCAL VOC.">
+              </figure>
+              <p class="is-size-7 has-text-centered">
+                Qualitative object discovery results.
+              </p>
+            </div>
+
+            <div class="column is-full">
+              <figure class="image">
+                <img src="./static/images/results.webp"
+                     alt="Object discovery benchmark results on VOC, COCO, MOVi-C, and MOVi-E.">
+              </figure>
+              <p class="is-size-7 has-text-centered">
+                Quantitative comparison across four datasets. Best results are highlighted in <b>bold</b>, while second-best results are indicated by <u>underlining</u>.
+              </p>
+            </div>
+          </div>
+
+          <h3 class="title is-4" style="margin-top: 40px;">
+            Downstream Applications
+          </h3>
+          <p>
+            On PASCAL VOC, merging improves DINOSAUR's top-1 object
+            recognition accuracy from 80.5 to 83.0 and set prediction
+            accuracy from 74.3 to 77.0. On CLEVRTex, applying merging
+            to a pretrained SlotDiffusion model reduces compositional
+            generation FID from 35.26 to 29.74 and increases mIoU from
+            57.20 to 64.47. Qualitative results also demonstrate improved
+            object-level editing and background manipulation.
+          </p>
+
+          <div class="columns is-centered is-multiline" style="margin-top: 20px;">
+            <div class="column is-full">
+              <div class="image-carousel" id="image-carousel" aria-roledescription="carousel" aria-label="Research figures">
+                <div class="image-carousel__viewport">
+                  <figure class="image-carousel__slide is-active" aria-hidden="false"><img src="./static/images/slotedit.webp" alt="Qualitative object-level editing results with and without slot merging."><figcaption class="is-size-7 has-text-centered">Object-level editing: slot merging improves object removal, segmentation, and background swapping.</figcaption></figure>
+                  <figure class="image-carousel__slide" aria-hidden="true" inert><img src="./static/images/downstream1.webp" alt="Object discovery examples on a train, dog, and boat."><figcaption class="is-size-7 has-text-centered">Object recognition on PASCAL VOC with and without slot merging. Green boxes indicate correct predictions, while red boxes indicate incorrect ones. For the dog example (second row), the baseline assigns 44% probability to sheep and 18% to dog, whereas the merged representation assigns 67% to dog and 17% to sheep.</figcaption></figure>
+                  <figure class="image-carousel__slide" aria-hidden="true" inert><img src="./static/images/downstream2.webp" alt="Object discovery examples comparing attention maps and results with and without merging."><figcaption class="is-size-7 has-text-centered">Set prediction on PASCAL VOC with and without slot merging. Green crosses indicate correct predictions; red crosses indicate incorrect predictions.</figcaption></figure>
+                </div>
+                <button class="image-carousel__arrow image-carousel__arrow--prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <button class="image-carousel__arrow image-carousel__arrow--next" type="button" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                <div class="image-carousel__dots" role="group" aria-label="Choose an image">
+                  <button type="button" class="is-active" aria-label="Show image 1" aria-current="true"></button>
+                  <button type="button" aria-label="Show image 2" aria-current="false"></button>
+                  <button type="button" aria-label="Show image 3" aria-current="false"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- BibTeX Section -->
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{chatzisavvas2026slots,
+  title={When Slots Compete: Slot Merging in Object-Centric Learning},
+  author={Chatzisavvas, Christos and Rigas, Panagiotis and Chamodrakas, Ioannis and Mitianoudis, Nikolaos and Katsouros, Vassilis and Ioannakis, George},
+  journal={arXiv preprint arXiv:2603.11246},
+  year={2026}
+}</code></pre>
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+          The website template is taken and adapted from 
+            <a href="https://github.com/nerfies/nerfies.github.io"> Nerfies</a>
+          and licensed under a 
+            <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="./static/js/index.js"></script>
+</body>
+</html>
